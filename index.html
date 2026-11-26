@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri Kebudayaan Indonesia</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8e7;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(120deg, #9f1239, #ea580c);
+    color: white;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #9f1239;
+    margin-bottom: 25px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    transition: transform .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background: #ddd;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card h3 {
+    color: #be123c;
+    margin-top: 0;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+.region {
+    display: inline-block;
+    background: #ffedd5;
+    color: #9a3412;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #881337;
+    color: white;
+    margin-top: 30px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>KEBUDAYAAN INDONESIA</h1>
+    <p>Mengenal Keindahan dan Keberagaman Budaya Nusantara</p>
+    <p>Bhinneka Tunggal Ika</p>
+</header>
+
+<div class="container">
+
+<h2>Galeri Kebudayaan Nusantara</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Baju%20adat%20Nias.jpg?width=800"
+alt="Pakaian adat Nias">
+<div class="card-content">
+<h3>Pakaian Adat Nias</h3>
+<p>Pakaian tradisional masyarakat Nias, Sumatra Utara, yang memiliki ciri khas warna dan hiasan adat.</p>
+<span class="region">Sumatra Utara</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Baju%20Bodo.jpg?width=800"
+alt="Baju Bodo">
+<div class="card-content">
+<h3>Baju Bodo</h3>
+<p>Pakaian adat perempuan suku Bugis yang dikenal dengan bentuknya yang khas.</p>
+<span class="region">Sulawesi Selatan</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Batak%20Ulos%20as%20Fashion.jpg?width=800"
+alt="Kain ulos Batak">
+<div class="card-content">
+<h3>Kain Ulos</h3>
+<p>Kain tradisional masyarakat Batak yang digunakan dalam berbagai upacara adat dan memiliki makna penghormatan serta kasih sayang.</p>
+<span class="region">Sumatra Utara</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tari%20Saman.jpg?width=800"
+alt="Tari Saman">
+<div class="card-content">
+<h3>Tari Saman</h3>
+<p>Tarian tradisional yang terkenal dengan gerakan tangan, tepukan, dan kekompakan para penarinya.</p>
+<span class="region">Aceh</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ramayana%20Kecak%20Dance%20Performance%20after%20sunset.jpg?width=800"
+alt="Tari Kecak">
+<div class="card-content">
+<h3>Tari Kecak</h3>
+<p>Tarian khas Bali yang menampilkan kelompok penari dengan irama suara "cak" secara bersama-sama.</p>
+<span class="region">Bali</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reog%20Ponorogo%20Indonesia.jpg?width=800"
+alt="Reog Ponorogo">
+<div class="card-content">
+<h3>Reog Ponorogo</h3>
+<p>Kesenian tradisional yang terkenal dengan topeng besar berhias bulu merak.</p>
+<span class="region">Jawa Timur</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Angklung-arumba.jpg?width=800"
+alt="Alat musik angklung">
+<div class="card-content">
+<h3>Angklung</h3>
+<p>Alat musik tradisional dari bambu yang dimainkan dengan cara digoyangkan.</p>
+<span class="region">Jawa Barat</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Memainkan%20gamelan.jpg?width=800"
+alt="Alat musik gamelan">
+<div class="card-content">
+<h3>Gamelan</h3>
+<p>Seperangkat alat musik tradisional yang terdiri atas berbagai instrumen seperti gong dan bonang.</p>
+<span class="region">Jawa</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Indonesian%20Batik%20Display.jpg?width=800"
+alt="Kain batik">
+<div class="card-content">
+<h3>Batik</h3>
+<p>Karya seni menghias kain menggunakan motif dan teknik pewarnaan khas Indonesia.</p>
+<span class="region">Berbagai daerah</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rumah%20Batak%20Toba.jpg?width=800"
+alt="Rumah adat Batak Toba">
+<div class="card-content">
+<h3>Rumah Bolon</h3>
+<p>Rumah adat masyarakat Batak Toba dengan bentuk atap yang khas.</p>
+<span class="region">Sumatra Utara</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Noken.jpg?width=800"
+alt="Noken Papua">
+<div class="card-content">
+<h3>Noken</h3>
+<p>Tas tradisional Papua yang dibuat dengan teknik merajut atau menganyam serat alam.</p>
+<span class="region">Papua</span>
+</div>
+</div>
+
+<div class="card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Traditional%20indonesian%20instrument%20being%20played%20at%20the%20indonesian%20embassy.jpg?width=800"
+alt="Alat musik tradisional Indonesia">
+<div class="card-content">
+<h3>Musik Tradisional</h3>
+<p>Musik tradisional menjadi bagian penting dari upacara adat dan kehidupan masyarakat Indonesia.</p>
+<span class="region">Nusantara</span>
+</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+    <h2 style="color:white">Cintai dan Lestarikan Budaya Indonesia</h2>
+    <p>Keberagaman budaya adalah kekayaan bangsa Indonesia.</p>
+</footer>
+
+</body>
+</html>
